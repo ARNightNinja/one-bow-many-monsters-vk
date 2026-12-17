@@ -1,0 +1,12 @@
+{
+  "advertisement": {
+    "minimumDelayBetweenInterstitial": 30,
+    "interstitial": { "preloadOnStart": true, "autoShow": [] },
+    "rewarded": { "preloadOnStart": true },
+    "useBuiltInErrorPopup": false,
+    "backfillId": ""
+  },
+  "payments": [],
+  "leaderboards": [],
+  "sendAnalyticsEvents": false
+}
