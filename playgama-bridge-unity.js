@@ -135,10 +135,10 @@ async function klgStart() {
         window.KlgPlaygama.initialized=true
         bridge.setGameLoadingProgress(0)
         await klgWaitForViewport()
-        await klgLoadScript('Build/4f059f56cfc27adde56bcaa4913a3fb6.loader.js')
+        await klgLoadScript('Build/fe037ae65547c862834f276b941ed789.loader.js')
         await klgWaitForViewport()
         const instance=await createUnityInstance(CANVAS,{
-            dataUrl:'Build/971847b87ab7012e1b5ad2f433d7e1e3.data.unityweb',frameworkUrl:'Build/8aa01bcca9f5745065d0840048120a2f.framework.js.unityweb',codeUrl:'Build/d7db5c35db2c849aefd109bf1cf1900e.wasm.unityweb',
+            dataUrl:'Build/dc9a3097dd876fe32060407acc9f4575.data.unityweb',frameworkUrl:'Build/8aa01bcca9f5745065d0840048120a2f.framework.js.unityweb',codeUrl:'Build/5ce9082b03b05b82afb52afdd92de0eb.wasm.unityweb',
             streamingAssetsUrl:'StreamingAssets',companyName:"DefaultCompany",productName:"ArchervsMonsters",productVersion:"1.3.1"
         },onUnityLoadingProgressChanged)
         window.unityInstance=instance;CANVAS.focus();flushMessageQueue()
