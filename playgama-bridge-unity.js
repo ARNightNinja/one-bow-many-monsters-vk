@@ -130,7 +130,7 @@ async function klgStart() {
     try {
         if (!window.bridge) throw new Error('Could not load Playgama Bridge')
         CANVAS.addEventListener('contextmenu', event => event.preventDefault())
-        bridge.engine='unity';bridge.gameVersion="1.3.1"
+        bridge.engine='unity';bridge.gameVersion="1.3.2"
         await klgBounded(bridge.initialize(),'SDK initialization')
         window.KlgPlaygama.initialized=true
         bridge.setGameLoadingProgress(0)
@@ -138,8 +138,8 @@ async function klgStart() {
         await klgLoadScript('Build/fe037ae65547c862834f276b941ed789.loader.js')
         await klgWaitForViewport()
         const instance=await createUnityInstance(CANVAS,{
-            dataUrl:'Build/dc9a3097dd876fe32060407acc9f4575.data.unityweb',frameworkUrl:'Build/8aa01bcca9f5745065d0840048120a2f.framework.js.unityweb',codeUrl:'Build/5ce9082b03b05b82afb52afdd92de0eb.wasm.unityweb',
-            streamingAssetsUrl:'StreamingAssets',companyName:"DefaultCompany",productName:"ArchervsMonsters",productVersion:"1.3.1"
+            dataUrl:'Build/b9ec948a1df82fe067996e3b5239b428.data.unityweb',frameworkUrl:'Build/8aa01bcca9f5745065d0840048120a2f.framework.js.unityweb',codeUrl:'Build/5ce9082b03b05b82afb52afdd92de0eb.wasm.unityweb',
+            streamingAssetsUrl:'StreamingAssets',companyName:"DefaultCompany",productName:"ArchervsMonsters",productVersion:"1.3.2"
         },onUnityLoadingProgressChanged)
         window.unityInstance=instance;CANVAS.focus();flushMessageQueue()
     } catch(error) {klgFailure(error)}
